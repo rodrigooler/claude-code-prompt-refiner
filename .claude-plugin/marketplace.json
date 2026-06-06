@@ -1,0 +1,25 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "claude-code-prompt-refiner",
+  "description": "On-demand prompt refiner for Claude Code — sharpen a rough request before Claude acts on it.",
+  "owner": {
+    "name": "rodrigooler"
+  },
+  "plugins": [
+    {
+      "name": "prompt-refiner",
+      "source": "./",
+      "description": "Run /refine to turn a rough request into a sharp, surgical restatement before Claude acts on it.",
+      "version": "1.0.0",
+      "author": {
+        "name": "rodrigooler",
+        "url": "https://github.com/rodrigooler"
+      },
+      "homepage": "https://github.com/rodrigooler/claude-code-prompt-refiner",
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": ["prompt", "prompt-engineering", "refine", "productivity"],
+      "tags": ["prompt", "prompt-engineering", "productivity", "refine"]
+    }
+  ]
+}

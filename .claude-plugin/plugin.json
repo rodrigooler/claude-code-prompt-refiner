@@ -1,0 +1,13 @@
+{
+  "name": "prompt-refiner",
+  "version": "1.0.0",
+  "description": "On-demand prompt refiner for Claude Code. Run /refine to turn a rough request into a sharp, surgical restatement before Claude acts on it.",
+  "author": {
+    "name": "rodrigooler",
+    "url": "https://github.com/rodrigooler"
+  },
+  "homepage": "https://github.com/rodrigooler/claude-code-prompt-refiner",
+  "repository": "https://github.com/rodrigooler/claude-code-prompt-refiner",
+  "license": "MIT",
+  "keywords": ["prompt", "prompt-engineering", "refine", "productivity", "claude-code", "skill"]
+}
